@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.0.38](https://github.com/nsheaps/dotfiles/compare/v0.0.37...v0.0.38) (2026-12-22)
+
+### Maintenance
+
+* **deps:** update dependency release-it to ^21.1.1 ([#50](https://github.com/nsheaps/dotfiles/issues/50)) ([7cc1d45](https://github.com/nsheaps/dotfiles/commit/7cc1d4590ea8daf32a377bde16103f62996f76bd))
+* **deps:** update dependency release-it to ^21.1.2 ([#51](https://github.com/nsheaps/dotfiles/issues/51)) ([d19fcd5](https://github.com/nsheaps/dotfiles/commit/d19fcd5711bf77b50a70ab814b0d66aee291d2d6))
+* **deps:** update nsheaps/agents digest to 12c3c3e ([7c952ef](https://github.com/nsheaps/dotfiles/commit/7c952ef8a4b42d6288c33158d6ddc897be5fbc78))
+* **deps:** update nsheaps/agents digest to 21144fb ([e0ed152](https://github.com/nsheaps/dotfiles/commit/e0ed15222f689e1cf300d0e3972017750c2000cd))
+* **deps:** update nsheaps/agents digest to 532533d ([7f7ac39](https://github.com/nsheaps/dotfiles/commit/7f7ac394a2cd0e3e40da28bbaebe3ba481db82ec))
+* **deps:** update nsheaps/agents digest to 8b2f6b1 ([42b4f2b](https://github.com/nsheaps/dotfiles/commit/42b4f2b9d5602e2b6363fb7d376d283cdb62347a))
+* **deps:** update nsheaps/agents digest to b7f8d98 ([b3eac18](https://github.com/nsheaps/dotfiles/commit/b3eac1839397d997562c77c55097353ad2e0d835))
+* **deps:** update nsheaps/agents digest to c3a42cd ([eedb7e8](https://github.com/nsheaps/dotfiles/commit/eedb7e8badd7851c9216711be79e506b3a568eb4))
+* **deps:** update nsheaps/agents digest to dddb911 ([3cf15d0](https://github.com/nsheaps/dotfiles/commit/3cf15d00aac8fb6bd3b289b8537d2b5efa3a4c86))
+* **deps:** update yarn to v4.19.0 ([#52](https://github.com/nsheaps/dotfiles/issues/52)) ([a40f1de](https://github.com/nsheaps/dotfiles/commit/a40f1de6eedd098ccd5c946b83810296d844049a))
+
 ## [0.0.37](https://github.com/nsheaps/dotfiles/compare/v0.0.36...v0.0.37) (2026-11-06)
 
 ### Maintenance
