@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.39](https://github.com/nsheaps/dotfiles/compare/v0.0.38...v0.0.39) (2026-12-23)
+
+### Maintenance
+
+* **deps:** update dependency release-it to ^21.1.3 ([#54](https://github.com/nsheaps/dotfiles/issues/54)) ([0a0e2dc](https://github.com/nsheaps/dotfiles/commit/0a0e2dc0000a27c60a96b7435fd3b2c72500c69b))
+
 ## [0.0.38](https://github.com/nsheaps/dotfiles/compare/v0.0.37...v0.0.38) (2026-12-22)
 
 ### Maintenance
