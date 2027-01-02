@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.41](https://github.com/nsheaps/dotfiles/compare/v0.0.40...v0.0.41) (2027-01-02)
+
+### Maintenance
+
+* **deps:** update ubuntu docker tag to v26 ([#55](https://github.com/nsheaps/dotfiles/issues/55)) ([fa88f15](https://github.com/nsheaps/dotfiles/commit/fa88f15eb5812932196ad20088cc447b63d3f1ab))
+
 ## [0.0.40](https://github.com/nsheaps/dotfiles/compare/v0.0.39...v0.0.40) (2026-12-29)
 
 ### Maintenance
